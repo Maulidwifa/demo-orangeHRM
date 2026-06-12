@@ -1,0 +1,11 @@
+node_modules/
+.playwright-cli/
+readme/
+lastTestRun.txt
+playwright.config.ts
+package.json
+tsconfig.ts
+package-lock.json
+playwright-report/
+test-results/
+tsconfig.json

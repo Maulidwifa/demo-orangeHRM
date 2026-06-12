@@ -1,0 +1,9 @@
+export const SIDEBAR_MENU = {
+  ADMIN: 'Admin',
+  PIM: 'PIM',
+  LEAVE: 'Leave',
+  MY_INFO: 'My Info',
+  RECRUITMENT: 'Recruitment',
+} as const;
+
+export type SidebarMenu = (typeof SIDEBAR_MENU)[keyof typeof SIDEBAR_MENU];
