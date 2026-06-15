@@ -15,7 +15,14 @@ test.describe('OrangeHRM Dashboard Scenarios', () => {
       SIDEBAR_MENU.LEAVE,
       SIDEBAR_MENU.MY_INFO,
       SIDEBAR_MENU.PIM,
-      SIDEBAR_MENU.RECRUITMENT
+      SIDEBAR_MENU.RECRUITMENT,
+      SIDEBAR_MENU.PERFORMANCE,
+      SIDEBAR_MENU.DIRECTORY,
+      // SIDEBAR_MENU.MAINTENANCE,
+      SIDEBAR_MENU.BUZZ,
+      SIDEBAR_MENU.CLAIM,
+      SIDEBAR_MENU.TIME,
+      SIDEBAR_MENU.DASHBOARD
     ];
 
     for (const menu of menus) {

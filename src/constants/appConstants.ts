@@ -12,6 +12,6 @@ export const APP_CONSTANTS = {
   TIMEOUTS: {
     SHORT: 5000,
     MEDIUM: 10000,
-    LONG: 30000,
+    LONG: 300000,
   },
 };

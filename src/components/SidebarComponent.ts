@@ -1,5 +1,4 @@
 import { Page, Locator } from '@playwright/test';
-import { SIDEBAR_MENU, SidebarMenu } from '@constants/sidebarMenu';
 
 export class SidebarComponent {
   private readonly menuItems: (menuName: string) => Locator;
